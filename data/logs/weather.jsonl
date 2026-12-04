@@ -1199,3 +1199,4 @@
 {"temp_c": 11.75, "feels_like_c": 11.38, "humidity_pct": 92, "wind_speed_mps": 7.6, "weather_main": "Rain", "weather_description": "moderate rain", "rain_1h_mm": 1.04, "snow_1h_mm": null, "polled_at": "2026-12-01T12:08:11.665909+00:00"}
 {"temp_c": 13.38, "feels_like_c": 13.1, "humidity_pct": 89, "wind_speed_mps": 5.4, "weather_main": "Rain", "weather_description": "light rain", "rain_1h_mm": 0.13, "snow_1h_mm": null, "polled_at": "2026-12-02T11:13:48.470090+00:00"}
 {"temp_c": 10.2, "feels_like_c": 9.76, "humidity_pct": 95, "wind_speed_mps": 4.12, "weather_main": "Clouds", "weather_description": "overcast clouds", "rain_1h_mm": null, "snow_1h_mm": null, "polled_at": "2026-12-03T13:46:32.308389+00:00"}
+{"temp_c": 10.54, "feels_like_c": 10.16, "humidity_pct": 96, "wind_speed_mps": 2.57, "weather_main": "Mist", "weather_description": "mist", "rain_1h_mm": null, "snow_1h_mm": null, "polled_at": "2026-12-04T08:31:49.547923+00:00"}
